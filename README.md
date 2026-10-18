@@ -31,3 +31,7 @@ Codex generated the initial implementation, design, test code, and submission dr
 ## Business hypothesis
 
 The free planner is a proposed acquisition channel. A possible future paid version would offer calendar conflict checking and synchronized planning, with optional university licenses. Proposed prices and demand are hypotheses, not validated metrics. No paid services or billing exist in this prototype.
+
+## Live browser demo
+
+Open https://vivaankandhari.github.io/campussprint/ to run the actual app. Published and browser interactions checked on 18 October 2026. The repository retains the complete source and local run instructions.
