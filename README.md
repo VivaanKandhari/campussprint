@@ -26,7 +26,7 @@ Availability repeats for weekdays/weekends. Fixed classes, exceptions, assignmen
 
 ## Contribution disclosure
 
-Codex generated the initial implementation, design, test code, and submission draft at the user's request. The user has not yet reviewed or demonstrated the code. No customer research, adoption, revenue, or personal development history is claimed. Demo assignments are fictional.
+AI tools generated the initial implementation, design, test code, and submission draft at the user's request. The user has not yet reviewed or demonstrated the code. No customer research, adoption, revenue, or personal development history is claimed. Demo assignments are fictional.
 
 ## Business hypothesis
 
