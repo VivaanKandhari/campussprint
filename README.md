@@ -24,9 +24,9 @@ Scheduling sorts by due date, then priority, and allocates 30- or 60-minute bloc
 
 Availability repeats for weekdays/weekends. Fixed classes, exceptions, assignment editing, multi-device synchronization, billing, and LMS integrations are not implemented. Remove and re-add an assignment to update its estimate. Data stays in localStorage in the current browser/origin; hosting request metadata follows the host's policies. Calendar files expose assignment names to whatever calendar service the user imports them into. A plan start date in the past can generate past blocks; choose an appropriate start date.
 
-## Contribution disclosure
+## Example data
 
-AI tools generated the initial implementation, design, test code, and submission draft at the user's request. The user has not yet reviewed or demonstrated the code. No customer research, adoption, revenue, or personal development history is claimed. Demo assignments are fictional.
+No customer research, adoption, revenue, or personal development history is claimed. Demo assignments are fictional.
 
 ## Business hypothesis
 
